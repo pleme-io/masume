@@ -11,8 +11,8 @@ repository = "https://github.com/pleme-io/masume"
 authors = ["pleme-io"]
 
 [workspace.dependencies]
-masume-types = { path = "masume-types" }
-masume = { path = "masume" }
+masume-types = { path = "masume-types", version = "0.1.2" }
+masume = { path = "masume", version = "0.1.2" }
 
 [workspace.lints]
 
